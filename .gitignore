@@ -1,0 +1,13 @@
+test.db
+test-output/
+target/
+*.iml
+.idea/
+.settings/
+.classpath
+.project
+*.log
+*.class
+*.jar
+*.war
+*.ear
